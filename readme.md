@@ -3,7 +3,7 @@ Contributors: ahortin
 Tags: page-template, post-template  
 Requires at least: 6.0  
 Tested up to: 7.0  
-Stable tag: 1.0.0  
+Stable tag: 1.0.1 
 License: GPLv2 or later  
 License URI: http://www.gnu.org/licenses/gpl-2.0.html  
 
@@ -11,7 +11,7 @@ A simple plugin to display the name of the template currently in use for the pag
 
 ## Description
 
-Adds a column with the name of the page template currently in use, onto the Post/Page list screen. This will save you from editing each order dsimple to vidwe the name of the tempplate currently in use.
+Adds a column with the name of the page template currently in use, onto the Post/Page list screen. This will save you from editing each page simply to view the name of the template currently in use.
 
 ## Installation
 
@@ -27,6 +27,9 @@ Adds a column with the name of the page template currently in use, onto the Post
 
 
 ## Changelog
+
+### 1.0.1 - 03 June 2026
+- Fixed typos in readme
 
 ### 1.0.0 - 03 June 2026
 - Initial version 🎉
