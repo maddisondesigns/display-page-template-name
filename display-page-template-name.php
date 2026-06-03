@@ -3,7 +3,7 @@
 Plugin Name: Display Page Template Name
 Plugin URI: https://github.com/maddisondesigns/display-page-template-name
 Description: A simple plugin to display the name of the template currently in use for the page/post.
-Version: 1.0.0
+Version: 1.0.1
 Author: Anthony Hortin
 Author URI: http://maddisondesigns.com
 Text Domain: display-page-template-name
